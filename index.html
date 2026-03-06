@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="/css/style.css" />
+    <link
+      rel="stylesheet"
+      href="/css/particle.css" />
+    <title>Counter with Vanilla JavaScript</title>
+  </head>
+  <body>
+    <main>
+      <div
+        class=""
+        id="counter-range">
+        <input
+          type="range"
+          id="counter-range-input-increment"
+          min="1"
+          max="100"
+          value="1"
+          step="1" />
+        <label for="counter-range"
+          >Set the range of the increment counter</label
+        >
+        <input
+          type="range"
+          id="counter-range-input-decrement"
+          min="1"
+          max="100"
+          value="1"
+          step="1" />
+        <label for="counter-range"
+          >Set the range of the decrement counter</label
+        >
+      </div>
+      <div class="counter-clicks">
+        Click Counts:
+
+        <span id="clickCounts">0</span>
+      </div>
+      <div class="box">
+        <h1 id="counter">0</h1>
+        <button id="decrement">
+          Decrement
+          <div class=""><span id="limiterDec">1</span>-</div>
+        </button>
+        <button id="increment">
+          Increment
+          <div class=""><span id="limiterInc">1</span>+</div>
+        </button>
+      </div>
+      <div id="particles-js"></div>
+    </main>
+    <!-- java-script -->
+
+    <script src="/js/index.js"></script>
+    <!-- <script src="particles.js"></script> -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="/js/particle.js"></script>
+  </body>
+</html>
